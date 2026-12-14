@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unreal Engine MCP",
+    "description": "Connects DSH to the Unreal Engine 5.9 MCP server so the agent can use its Unreal tools (names start with mcp__unreal-mcp__) to inspect and edit the open editor. Requires Unreal Editor running with the Unreal MCP and All Toolsets plugins enabled and the local server at http://127.0.0.1:8000/mcp (localhost, no authentication). DSH starts if the editor is closed and retries the connection; after repeated failures, start the editor and reload this bundle or restart DSH. Agent tool calls can change project assets, including Blueprints.",
+    "detail": "docs/DETAIL.md"
+  }
+}

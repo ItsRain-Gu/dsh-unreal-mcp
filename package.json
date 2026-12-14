@@ -1,0 +1,25 @@
+{
+  "name": "@itsrain-gu/dsh-unreal-mcp",
+  "version": "1.0.0",
+  "description": "A DSH config bundle that connects DeepSeek Harness to Unreal Engine 5.9's built-in Unreal MCP server.",
+  "private": true,
+  "license": "MIT",
+  "author": "ItsRain-Gu",
+  "type": "module",
+  "keywords": ["dsh", "dsh-plugin", "mcp", "unreal-engine", "unreal-engine-5"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ItsRain-Gu/dsh-unreal-mcp.git"
+  },
+  "homepage": "https://github.com/ItsRain-Gu/dsh-unreal-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ItsRain-Gu/dsh-unreal-mcp/issues"
+  },
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "DEPLOY.md", "README.md", "README.zh.md", "LICENSE"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

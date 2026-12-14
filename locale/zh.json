@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "虚幻引擎 MCP",
+    "description": "把 DSH 连接到虚幻引擎 5.9 的 MCP 服务器，让智能体使用以 mcp__unreal-mcp__ 开头的 Unreal 工具查看和修改当前打开的编辑器。需要虚幻编辑器正在运行，并启用 Unreal MCP 和 All Toolsets 插件，本地服务器默认监听 http://127.0.0.1:8000/mcp（仅本机、无身份验证）。编辑器未打开时 DSH 仍会启动并自动重试连接；连续失败后，请打开编辑器并重新加载此插件或重启 DSH。智能体的工具调用可以修改项目资产（包括蓝图）。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
