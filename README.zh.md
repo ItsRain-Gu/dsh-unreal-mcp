@@ -34,6 +34,16 @@
 
 如果 DSH 比编辑器先启动，DSH 仍会启动并自动重试连接。连续失败后，打开编辑器并重新加载插件（关闭再启用），或重启 DSH。
 
+### 通过 npm 安装
+
+包已发布为 `@itsraingu/dsh-unreal-mcp`。如果你有 DSH CLI，可以安装到 profile：
+
+```sh
+dsh plugin --profile desktop add @itsraingu/dsh-unreal-mcp
+```
+
+也可以在 DSH 的插件管理器里用包名安装 `@itsraingu/dsh-unreal-mcp`。如果之前装过本地目录版本，请先移除旧版本；两个版本注册的 MCP 服务器名都是 `unreal-mcp`。
+
 ### 修改端口或 URL
 
 服务器地址在 [`cordis.patch.yml`](cordis.patch.yml) 中：

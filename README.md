@@ -34,6 +34,16 @@ It does **not** include Unreal Engine, the Unreal MCP plugin, or DSH itself. Tho
 
 If DSH starts before the editor, it still starts and retries the connection. After repeated failures, start the editor and reload the plugin (toggle it off/on) or restart DSH.
 
+### From npm
+
+The package is published as `@itsraingu/dsh-unreal-mcp`. If you have the DSH CLI available, install it into your profile with:
+
+```sh
+dsh plugin --profile desktop add @itsraingu/dsh-unreal-mcp
+```
+
+You can also install `@itsraingu/dsh-unreal-mcp` by package name through DSH's plugin manager. If you previously installed a local checkout, remove that copy first; both register the MCP server name `unreal-mcp`.
+
 ### Changing the port or URL
 
 The server URL is set in [`cordis.patch.yml`](cordis.patch.yml):
