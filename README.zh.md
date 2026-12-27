@@ -19,10 +19,12 @@
 - Unreal Engine 5.9（该版本的 Unreal MCP 是实验特性）
 - 打开 Unreal Editor，并启用 **Unreal MCP** 和 **All Toolsets** 插件
 - Unreal MCP 服务器监听在 `http://127.0.0.1:8000/mcp`（默认）
-- DSH Desktop 0.3.x，已验证 `0.3.0-rc.2`；bundle 声明 `engines.dsh: ^0.3.0-rc.2`
+- DSH Desktop 0.3.x 或 0.4.x，包括 `0.3.0-rc.2` 和 `0.4.0-rc.1`
 - DSH 和 Unreal Editor 在同一台电脑上。该服务器没有身份验证，不适合远程使用。
 
 ## 安装
+
+**从 1.0.0 升级到 1.0.1** 时，如果通过 npm 安装，请在 DSH 插件管理器里更新，或在下方安装命令的包名末尾加上 `@latest`。如果从本地目录安装，请拉取最新代码或替换解压目录。重新加载后确认插件已启用，无需跳过版本检查。
 
 1. clone 或下载本仓库，必要时解压：
    ```sh
@@ -69,7 +71,7 @@ url: http://127.0.0.1:8000/mcp
 ## 兼容性与维护
 
 - Unreal MCP 在 Unreal Engine 5.9 中属于实验特性；不同引擎版本之间，设置、工具和协议行为都可能变化。
-- 本 bundle 声明 `engines.dsh: ^0.3.0-rc.2`。如果新的 DSH 版本超出该范围，可能需要调整范围并重新验证。
+- 兼容范围为 `^0.3.0-rc.2 || ^0.4.0-rc.1`。实测 DSH `0.4.0-rc.1` 自带的 MCP 客户端成功注册了上述 4 个工具，调用 `list_toolsets` 可获取 UE 5.9 的蓝图工具集。
 - 如果 Epic Games 后续在 Unreal MCP 的客户端设置中原生支持 DSH，这个 bundle 可能就不再需要。
 
 ## 相关

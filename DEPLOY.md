@@ -1,6 +1,6 @@
 # 部署到另一台电脑（Windows + UE 5.9 + DSH）
 
-适用条件：**DSH Desktop 与 UE 5.9 安装在同一台 Windows 电脑**，通过本机回环地址连接。已验证 DSH `0.3.0-rc.2`、UE 5.9。
+适用条件：**DSH Desktop 与 UE 5.9 安装在同一台 Windows 电脑**，通过本机回环地址连接。已验证 DSH `0.3.0-rc.2` 和 `0.4.0-rc.1` 连接 UE 5.9。
 
 仓库地址：<https://github.com/ItsRain-Gu/dsh-unreal-mcp>
 
@@ -17,7 +17,7 @@
 
 ## 2. DSH Desktop 直接用 MCP 控制 UE
 
-1. 在新电脑安装 DSH Desktop（建议与当前相同的 `0.3.x` 版本），登录 DeepSeek 账号。
+1. 在新电脑安装 DSH Desktop 0.3.x 或 0.4.x，登录 DeepSeek 账号。DSH 0.4 用户请使用插件 1.0.1 或更高的兼容版本。
 2. 在新电脑上 clone 或下载本仓库，得到 `dsh-unreal-mcp` 文件夹（本包即配置型 bundle，不需要 `pnpm install`）。
 3. DSH 的 **Plugins > Add plugin** 选择 `dsh-unreal-mcp` 文件夹，启用 **虚幻引擎 MCP / Unreal Engine MCP**。
 4. 测试：在 DSH 里让它调用 `mcp__unreal-mcp__list_toolsets`。
@@ -41,4 +41,4 @@
 - 助手面板的 `Custom` ACP 智能体由 UE 在本机启动，因此也必须和 UE 在同一台电脑。
 - UE 的 Unreal Assistant 设置属于当前用户/项目，换电脑后需要重新填；DSH 的插件也需要在新电脑重新安装。
 - 登录凭据不要复制，在新电脑上重新登录 DSH。
-- 本 bundle 声明 `engines.dsh: ^0.3.0-rc.2`；若新电脑是 0.4 或更高版本，需要重新验证兼容性并调整该范围。
+- 插件 1.0.1 声明的 DSH 兼容范围为 `^0.3.0-rc.2 || ^0.4.0-rc.1`。如果升级到 DSH 0.4 后仍提示插件 1.0.0 不兼容，请在插件管理器中更新并重新启用插件。

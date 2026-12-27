@@ -19,10 +19,12 @@ It does **not** include Unreal Engine, the Unreal MCP plugin, or DSH itself. Tho
 - Unreal Engine 5.9 (Unreal MCP is experimental in this release)
 - Unreal Editor running with the **Unreal MCP** and **All Toolsets** plugins enabled
 - The Unreal MCP server listening at `http://127.0.0.1:8000/mcp` (default)
-- DSH Desktop 0.3.x, verified with `0.3.0-rc.2`; the bundle declares `engines.dsh: ^0.3.0-rc.2`
+- DSH Desktop 0.3.x or 0.4.x, including `0.3.0-rc.2` and `0.4.0-rc.1`
 - DSH and Unreal Editor on the same machine. The server has no authentication and is not designed for remote use.
 
 ## Install
+
+**Upgrading from 1.0.0 on DSH 0.4** — Update the npm package to **1.0.1** in the plugin manager or run the command below with `@latest` appended to the package name. For a local install, update the checkout or replace the extracted folder. Reload the plugin and make sure it is enabled. No compatibility override is needed.
 
 1. Clone or download this repository, then extract it if needed:
    ```sh
@@ -69,7 +71,7 @@ The patch sets a 180-second timeout per MCP tool call and enables reconnection. 
 ## Compatibility and maintenance
 
 - Unreal MCP is experimental in Unreal Engine 5.9; settings, tools, and protocol behavior may change between engine versions.
-- This bundle declares `engines.dsh: ^0.3.0-rc.2`. Newer DSH releases outside that range may require updating the range and re-verifying the bundle.
+- The range is `^0.3.0-rc.2 || ^0.4.0-rc.1`. On DSH `0.4.0-rc.1`, the bundled MCP client registered all four discovery and execution tools and returned Blueprint toolsets from UE 5.9 via `list_toolsets`.
 - If Epic Games later supports DSH natively in its Unreal MCP client settings, this bundle may become unnecessary.
 
 ## Related
